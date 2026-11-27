@@ -19,6 +19,20 @@
 
     <!-- Mantener systemInfo definido pero fuera de cuadro para evitar el fallback de ES-X -->
     <view name="system">
+        <!-- Solo rotular las carátulas genéricas cuando falta la del sistema.
+             Compartido por todos los layouts, incluso al volver a aplicarlos. -->
+        <carousel name="systemcarousel">
+            <showFallbackName>true</showFallbackName>
+        </carousel>
+        <text name="logoText">
+            <fontPath>./_inc/fonts/SST Bold.ttf</fontPath>
+            <fontSize>0.018</fontSize>
+            <color>202020FF</color>
+            <forceUppercase>false</forceUppercase>
+            <lineSpacing>1.0</lineSpacing>
+            <pos>0.50 0.53</pos>
+            <size>0.50 0.28</size>
+        </text>
         <text name="systemInfo">
             <origin>0 0</origin>
             <pos>1.50 1.50</pos>
