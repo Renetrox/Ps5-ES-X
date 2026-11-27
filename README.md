@@ -3,6 +3,10 @@
 
 ## Colecciones y carátulas de respaldo
 
+**TEST (2026-11-27):** nombre del sistema sobre la carátula genérica habilitado
+para pruebas en `main`. XML y recursos verificados; pendiente de validación visual
+en ES-X, especialmente con nombres largos y ambos layouts.
+
 Los metadatos por sistema son opcionales para que las colecciones sin descripción
 conserven el diseño. El carrusel de sistemas utiliza `_default_sys.png` cuando
 falta una carátula. En ese caso muestra el nombre del sistema sobre la carpeta
